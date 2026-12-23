@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Website | 个人主页</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+  background: #f5f7fa;
+  color: #243247;
+  line-height: 1.8;
+}
+header {
+  background: #142c49;
+  color: white;
+  padding: 24px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h2 { letter-spacing: 2px; }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 14px;
+}
+.hero {
+  background: linear-gradient(135deg,#142c49,#315b82);
+  color: white;
+  padding: 100px 8%;
+}
+.hero .tag {
+  color: #b9d7ef;
+  letter-spacing: 3px;
+}
+.hero h1 {
+  font-size: clamp(36px,6vw,58px);
+  margin: 16px 0;
+}
+.hero p {
+  color: #d8e4ef;
+  max-width: 650px;
+}
+.btn {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 12px 28px;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+}
+section {
+  padding: 70px 8%;
+}
+.section-title {
+  font-size: 28px;
+  color: #142c49;
+  margin-bottom: 25px;
+}
+.section-title span {
+  display: block;
+  color: #8294a8;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+.about {
+  max-width: 750px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(20,44,73,.06);
+}
+.card h3 {
+  color: #1d456b;
+  margin-bottom: 12px;
+}
+.card p { color: #65758a; }
+.contact {
+  background: #eaf0f6;
+}
+footer {
+  text-align: center;
+  background: #142c49;
+  color: #c5d2df;
+  padding: 25px;
+  font-size: 13px;
+}
+@media(max-width:600px) {
+  header { flex-direction: column; gap: 12px; }
+  nav a { margin: 0 8px; }
+  .hero { padding: 75px 8%; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h2>MY PROFILE</h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="tag">WELCOME TO MY WEBSITE</div>
+  <h1>Hello, I'm Zack.</h1>
+  <p>你好，欢迎来到我的个人主页。
+  我正在探索人工智能、大语言模型与数字技术，
+  持续学习，持续成长。</p>
+  <a class="btn" href="#about">了解更多 / Explore More</a>
+</div>
+
+<section id="about">
+  <h2 class="section-title">
+    关于我
+    <span>ABOUT ME</span>
+  </h2>
+  <div class="about">
+    <p>你好！我是 Zack。</p>
+    <p>我对人工智能、科技创新和数字化工具充满兴趣。
+    目前正在学习如何使用大语言模型和 AI 工具，
+    希望通过不断实践，将想法变成真正的作品。</p>
+    <p>I'm passionate about AI, technology,
+    and continuous learning. I enjoy exploring
+    new tools and turning ideas into reality.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">
+    我的技能
+    <span>MY SKILLS</span>
+  </h2>
+  <div class="cards">
+    <div class="card">
+      <h3>AI & 大模型</h3>
+      <p>学习使用人工智能工具和大语言模型。</p>
+    </div>
+    <div class="card">
+      <h3>Digital Tools</h3>
+      <p>探索数字化工具，提高工作和学习效率。</p>
+    </div>
+    <div class="card">
+      <h3>Continuous Learning</h3>
+      <p>保持好奇心，持续学习新技术。</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">
+    我的项目
+    <span>MY PROJECTS</span>
+  </h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Personal Website</h3>
+      <p>我的第一个个人网站，使用 AI 辅助开发。</p>
+    </div>
+    <div class="card">
+      <h3>AI Learning</h3>
+      <p>记录人工智能与大模型的学习成果。</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="section-title">
+    联系我
+    <span>CONTACT ME</span>
+  </h2>
+  <p>欢迎交流与合作。</p>
+  <p>Let's connect and create something great.</p>
+</section>
+
+<footer>
+  © 2026 Zack | Personal Website
+  <br>Built with AI & Passion
+</footer>
+
+</body>
+</html>
